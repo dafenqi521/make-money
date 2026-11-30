@@ -1,7 +1,43 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "scanned": 31,
   "targets": [
+    {
+      "code": "512010",
+      "name": "医药ETF易方达",
+      "category": "domestic_sector",
+      "weight": 0.0408,
+      "price": 0.387,
+      "score": 90.0,
+      "shares": 10500,
+      "amount": 4084.0
+    },
+    {
+      "code": "511010",
+      "name": "国债ETF国泰",
+      "category": "bond",
+      "weight": 0.3,
+      "price": 141.47,
+      "score": 60.0,
+      "shares": 200,
+      "amount": 30000.0
+    }
+  ],
+  "buy": [
+    {
+      "code": "512010",
+      "name": "医药ETF易方达",
+      "category": "domestic_sector",
+      "weight": 0.0408,
+      "price": 0.387,
+      "score": 90.0,
+      "shares": 10500,
+      "amount": 4084.0,
+      "action": "新买入",
+      "prev_weight": 0
+    }
+  ],
+  "sell": [
     {
       "code": "512800",
       "name": "银行ETF华宝",
@@ -10,19 +46,9 @@
       "price": 0.927,
       "score": 86.7,
       "shares": 6800,
-      "amount": 6312.0
-    },
-    {
-      "code": "511010",
-      "name": "国债ETF国泰",
-      "category": "bond",
-      "weight": 0.3,
-      "price": 141.386,
-      "score": 61.7,
-      "shares": 200,
-      "amount": 30000.0
+      "amount": 6312.0,
+      "action": "清仓",
+      "new_weight": 0
     }
-  ],
-  "buy": [],
-  "sell": []
+  ]
 }
