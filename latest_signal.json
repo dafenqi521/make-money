@@ -1,18 +1,41 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "scanned": 31,
   "targets": [
+    {
+      "code": "512010",
+      "name": "医药ETF易方达",
+      "category": "domestic_sector",
+      "weight": 0.1025,
+      "price": 0.393,
+      "score": 86.7,
+      "shares": 26000,
+      "amount": 10253.0
+    },
     {
       "code": "511260",
       "name": "十年国债ETF国泰",
       "category": "bond",
       "weight": 0.3,
-      "price": 136.458,
-      "score": 90.0,
+      "price": 136.536,
+      "score": 66.7,
       "shares": 200,
       "amount": 30000.0
     }
   ],
-  "buy": [],
+  "buy": [
+    {
+      "code": "512010",
+      "name": "医药ETF易方达",
+      "category": "domestic_sector",
+      "weight": 0.1025,
+      "price": 0.393,
+      "score": 86.7,
+      "shares": 26000,
+      "amount": 10253.0,
+      "action": "新买入",
+      "prev_weight": 0
+    }
+  ],
   "sell": []
 }
