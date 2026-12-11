@@ -1,51 +1,38 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "scanned": 31,
   "targets": [
     {
       "code": "512010",
       "name": "医药ETF易方达",
       "category": "domestic_sector",
-      "weight": 0.0824,
-      "price": 0.386,
+      "weight": 0.0831,
+      "price": 0.388,
       "score": 76.2,
-      "shares": 21300,
-      "amount": 8245.0
+      "shares": 21400,
+      "amount": 8315.0
     },
     {
       "code": "510880",
       "name": "红利ETF华泰柏瑞",
       "category": "domestic_broad",
-      "weight": 0.1354,
-      "price": 3.423,
+      "weight": 0.1391,
+      "price": 3.422,
       "score": 63.8,
-      "shares": 3900,
-      "amount": 13544.0
+      "shares": 4000,
+      "amount": 13906.0
     },
     {
       "code": "511260",
       "name": "十年国债ETF国泰",
       "category": "bond",
       "weight": 0.3,
-      "price": 136.54,
+      "price": 136.734,
       "score": 62.5,
       "shares": 200,
       "amount": 30000.0
     }
   ],
-  "buy": [
-    {
-      "code": "510880",
-      "name": "红利ETF华泰柏瑞",
-      "category": "domestic_broad",
-      "weight": 0.1354,
-      "price": 3.423,
-      "score": 63.8,
-      "shares": 3900,
-      "amount": 13544.0,
-      "action": "新买入",
-      "prev_weight": 0
-    }
-  ],
+  "buy": [],
   "sell": []
 }
