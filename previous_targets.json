@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "targets": [
     {
       "code": "511260",
       "name": "十年国债ETF国泰",
       "category": "bond",
       "weight": 0.3,
-      "price": 137.143,
+      "price": 136.981,
       "score": 78.3,
       "shares": 200,
       "amount": 30000.0
@@ -15,11 +15,11 @@
       "code": "510880",
       "name": "红利ETF华泰柏瑞",
       "category": "domestic_broad",
-      "weight": 0.1247,
-      "price": 3.43,
-      "score": 63.3,
-      "shares": 3600,
-      "amount": 12472.0
+      "weight": 0.1281,
+      "price": 3.45,
+      "score": 75.0,
+      "shares": 3700,
+      "amount": 12806.0
     }
   ]
 }
