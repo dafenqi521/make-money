@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "scanned": 31,
   "targets": [
     {
@@ -7,38 +7,12 @@
       "name": "红利ETF华泰柏瑞",
       "category": "domestic_broad",
       "weight": 0.3,
-      "price": 3.45,
+      "price": 3.48,
       "score": 100.0,
       "shares": 8600,
       "amount": 30000.0
     }
   ],
-  "buy": [
-    {
-      "code": "510880",
-      "name": "红利ETF华泰柏瑞",
-      "category": "domestic_broad",
-      "weight": 0.3,
-      "price": 3.45,
-      "score": 100.0,
-      "shares": 8600,
-      "amount": 30000.0,
-      "action": "加仓",
-      "prev_weight": 0.1372
-    }
-  ],
-  "sell": [
-    {
-      "code": "511260",
-      "name": "十年国债ETF国泰",
-      "category": "bond",
-      "weight": 0.3,
-      "price": 136.784,
-      "score": 66.7,
-      "shares": 200,
-      "amount": 30000.0,
-      "action": "清仓",
-      "new_weight": 0
-    }
-  ]
+  "buy": [],
+  "sell": []
 }
