@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "targets": [
     {
       "code": "510880",
       "name": "红利ETF华泰柏瑞",
       "category": "domestic_broad",
       "weight": 0.3,
-      "price": 3.48,
+      "price": 3.458,
       "score": 100.0,
       "shares": 8600,
       "amount": 30000.0

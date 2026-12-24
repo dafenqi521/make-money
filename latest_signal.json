@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "scanned": 31,
   "targets": [
     {
@@ -7,7 +7,7 @@
       "name": "红利ETF华泰柏瑞",
       "category": "domestic_broad",
       "weight": 0.3,
-      "price": 3.48,
+      "price": 3.458,
       "score": 100.0,
       "shares": 8600,
       "amount": 30000.0
