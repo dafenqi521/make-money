@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "targets": [
     {
       "code": "512800",
       "name": "银行ETF华宝",
       "category": "domestic_sector",
       "weight": 0.25,
-      "price": 0.915,
+      "price": 0.917,
       "score": 77.5,
-      "shares": 27300,
+      "shares": 27200,
       "amount": 25000.0
     },
     {
@@ -16,9 +16,9 @@
       "name": "红利ETF华泰柏瑞",
       "category": "domestic_broad",
       "weight": 0.3,
-      "price": 3.47,
+      "price": 3.491,
       "score": 72.5,
-      "shares": 8600,
+      "shares": 8500,
       "amount": 30000.0
     }
   ]
